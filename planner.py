@@ -13,6 +13,30 @@ def calculate_event_cost(attendees, package, room):
     are keys in the supplied dictionaries. See PROJECT_SPEC.md for the rules.
     """
     # TODO 1: Look up the unit price and room fee, calculate all four amounts,
+unit_price = REFRESHMENT_PRICES[package]
+room_fee = ROOM_FEES[room]
+
+   subtotal = attendees * unit_price
+
+if attendees >= 50:
+        discount = subtotal * 0.10
+    else:
+        discount = 0.00
+
+ total = subtotal - discount + room_fee
+
+return {
+        "subtotal": round(subtotal, 2),
+        "discount": round(discount, 2),
+        "room_fee": round(room_fee, 2),
+        "total": round(total, 2)
+    }
+
+def budget_balance(budget, total):
+    """Return the budget minus the total, rounded to two decimal places."""
+
+    return round(budget - total, 2)
+    
     # and RETURN a dictionary. Do not print or display values in this function.
     pass
 
@@ -20,4 +44,10 @@ def calculate_event_cost(attendees, package, room):
 def budget_balance(budget, total):
     """Return the budget minus the total, rounded to two decimal places."""
     # TODO 2: Return the remaining budget. A negative value means over budget.
+balance = budget_balance(budget, total)
+
+if balance >= 0:
+    print("Within budget")
+else:
+    print("Over budget")
     pass
