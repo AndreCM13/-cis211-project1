@@ -23,10 +23,6 @@ Skills = [
         "Music",
     ]
 
-    for skill in skills:
-        st.write(f"✅ {Skills}")
-
-
 # with a loop, and a profile dictionary with three labeled key-value pairs.
 st.info("Starter Home page: replace this message with your content.")
 
