@@ -16,7 +16,7 @@ def home_page():
 # TODO 3: Add your introduction, a list of at least four skills displayed
 st.header("Me")
 
-    me = [
+Skills = [
         "Basketball",
         "Education",
         "New Skills",
@@ -24,7 +24,7 @@ st.header("Me")
     ]
 
     for skill in skills:
-        st.write(f"✅ {me}")
+        st.write(f"✅ {Skills}")
 
 
 # with a loop, and a profile dictionary with three labeled key-value pairs.
