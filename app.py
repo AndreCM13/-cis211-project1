@@ -3,7 +3,6 @@ Run with: python -m streamlit run app.py
 Keep the three navigation entries and the two function interfaces in planner.py.
 """
 import streamlit as st
-from planner import REFRESHMENT_PRICES, ROOM_FEES, calculate_event_cost, budget_balance
 
 st.set_page_config(page_title="Learning Portfolio", layout="centered")
 
@@ -11,14 +10,31 @@ st.set_page_config(page_title="Learning Portfolio", layout="centered")
 def home_page():
     st.title("Learning Portfolio")
     st.caption("Student demonstration. Use a fictional persona or a public alias.")
-    # TODO 3: Add your introduction, a list of at least four skills displayed
-    # with a loop, and a profile dictionary with three labeled key-value pairs.
-    st.info("Starter Home page: replace this message with your content.")
+    st.header("About Me")
+    st.write("Hello my name is Andre. A sophomore whos major is business administration. Enjoy basketball, Enjoy Math and Science, Like developing new skills, play the trumpet."     )         
+
+# TODO 3: Add your introduction, a list of at least four skills displayed
+st.header("Me")
+
+    me = [
+        "Basketball",
+        "Education",
+        "New Skills",
+        "Music",
+    ]
+
+    for skill in skills:
+        st.write(f"✅ {me}")
+
+
+# with a loop, and a profile dictionary with three labeled key-value pairs.
+st.info("Starter Home page: replace this message with your content.")
 
 
 def coursework_page():
     st.title("Coursework Showcase")
     # TODO 4: Describe two earlier CIS 211 labs. Explain the purpose, relevant
+    "
     # Python/Streamlit concepts, and what YOU learned. Do not expose grades.
     st.info("Starter Coursework page: add two accurate lab descriptions.")
 
