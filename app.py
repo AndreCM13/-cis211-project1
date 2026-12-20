@@ -30,8 +30,8 @@ st.info("Starter Home page: replace this message with your content.")
 def coursework_page():
     st.title("Coursework Showcase")
     # TODO 4: Describe two earlier CIS 211 labs. Explain the purpose, relevant
-    st.info("The purpose of Lab 4 was to come up with your own club and explain the activites being done. Another purpose was to explain the time and date of the club and what should be bought.
-    st.info("The purpose of Lab 5 was to create a bakery. I had to setup the menu, price including shipping and discount.")
+st.info("The purpose of Lab 4 was to come up with your own club and explain the activites being done. Another purpose was to explain the time and date of the club and what should be bought.
+st.info("The purpose of Lab 5 was to create a bakery. I had to setup the menu, price including shipping and discount.")
 # Python/Streamlit concepts, and what YOU learned. Do not expose grades.
 st.info("Starter Coursework page: add two accurate lab descriptions.")
 
